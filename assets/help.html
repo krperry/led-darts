@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>LED Darts help</title>
+<style>
+:root { color-scheme: light dark; }
+body { max-width: 44rem; margin: 0 auto; padding: 1.5rem;
+       font: 1.125rem/1.6 Arial, Helvetica, sans-serif; }
+h1, h2, h3 { line-height: 1.2; }
+h2 { margin-top: 2.2rem; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid; padding: .45rem .7rem; text-align: left;
+         vertical-align: top; }
+li { margin: .4rem 0; }
+</style>
+</head>
+<body>
+<main>
+<h1>LED Darts help</h1>
+<nav aria-labelledby="contents">
+<h2 id="contents">On this page</h2>
+<ul>
+<li><a href="#start">Start</a></li>
+<li><a href="#how-to-play">How to play</a></li>
+<li><a href="#choose-a-game">Choose a game</a></li>
+<li><a href="#how-to-play-the-extended-games">How to play the extended games</a></li>
+<li><a href="#practice">Practice</a></li>
+<li><a href="#settings">Settings</a></li>
+<li><a href="#menus">Menus</a></li>
+<li><a href="#by-ear">Playing LED Darts by ear</a></li>
+</ul>
+</nav>
+<p>Darts for blind and sighted players. The original game plays like Safari and Darts by Tiger, a small white box of about 1980: six lights behind a card, and one button. The light runs, and where it stops is your score.</p>
+<p>The extended games have a full dartboard with 20 numbers, doubles, triples and the bull. You throw by ear or by eye, with three presses: 301, 501, cricket, around the clock and practice.</p>
+<p>Play starts the original. To play the newer games, set Game type in the main menu to extended.</p>
+<h2 id="start">Start</h2>
+<p>On Windows, download the installer from the <a href="https://github.com/krperry/led-darts/releases/latest">latest release</a> and run it. You do not need Python or an administrator password. The installer is not signed, so Windows may warn about it. If there is no release yet, run it from the source code.</p>
+<p>To run from the source code, install <a href="https://docs.astral.sh/uv/">uv</a> and use:</p>
+<pre><code>uv run main.py</code></pre>
+<p>It speaks through JAWS, NVDA or another running screen reader, and uses Windows speech if there is none.</p>
+<p>New to the game? Open Help, then Learn the sounds. <a href="#by-ear">ACCESSIBILITY.md</a> teaches the game by ear.</p>
+<h2 id="how-to-play">How to play</h2>
+<p>This plays like Safari and Darts by Tiger of about 1980: a small white box with six lights behind a card. With the dart card it is a dartboard, and with the safari card a hunt.</p>
+<p>Hold Space for a second or two, and let go. The light runs, and where it stops is your score. A short press works too: then the light runs for one second.</p>
+<p>Darts: the bullseye is 50 points. The first player above 90 wins at once. If nobody gets there in five attempts, the most points win.</p>
+<p>Safari: the lion is 20 points, the giraffe and the zebra 10 each. The elephant gets away. The evil spirit takes 10 points and the quicksand 20. The most points after five attempts win.</p>
+<p>One to four people can play, or you and the computer. On the handheld you turned two small dials for the score and the attempts. Here they turn by themselves.</p>
+<p>Where the light stops is chance. Skill does not help here, but it does in the new games.</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">Space or Enter</th><td>PLAY: hold it and let go, or just press</td></tr>
+<tr><th scope="row">W</th><td>Whose turn it is</td></tr>
+<tr><th scope="row">P</th><td>All points</td></tr>
+<tr><th scope="row">L</th><td>The last light</td></tr>
+<tr><th scope="row">C</th><td>What is on the card</td></tr></tbody></table>
+<p>These keys work in every game:</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">R</th><td>What happened last</td></tr>
+<tr><th scope="row">Backspace</th><td>The last message again</td></tr>
+<tr><th scope="row">F1</th><td>What to do now. Press it again for the full help page.</td></tr>
+<tr><th scope="row">Escape</th><td>Stop the game and open the game menu</td></tr></tbody></table>
+<p>The question keys never change the game. The mouse can press the keys and cards in the picture, but is never needed.</p>
+<h2 id="choose-a-game">Choose a game</h2>
+<p>The main menu has Play, Game type, the game, Options, High scores, Settings and Help. The game remembers what you chose, also the next time you start it.</p>
+<p>Game type is original or extended.</p>
+<h3 id="the-original-games">The original games</h3>
+<ul><li><strong>The original game:</strong> the dart card; above 90 points wins</li>
+<li><strong>Safari:</strong> the other card, with animals and quicksand</li></ul>
+<p>Options:</p>
+<ul><li><strong>Players:</strong> you and the computer; 1; 2; 3; 4. At first you and the computer. In the original: you and the computer, or one to four people.</li>
+<li><strong>Computer speed:</strong> slow; regular; fast. At first regular. The pause before the computer throws.</li></ul>
+<h3 id="the-extended-games">The extended games</h3>
+<ul><li><strong>301:</strong> from 301 down to exactly zero</li>
+<li><strong>501:</strong> the same from 501</li>
+<li><strong>Cricket:</strong> close 20 to 15 and the bull</li>
+<li><strong>Around the clock:</strong> 1 to 20 in order, and then the bull</li>
+<li><strong>301 for two:</strong> two people at one keyboard</li>
+<li><strong>501 for two:</strong> the same from 501</li>
+<li><strong>Cricket for two:</strong> two people at one keyboard</li></ul>
+<p>Options:</p>
+<ul><li><strong>Computer players:</strong> easy; regular; hard. At first regular. How well the computer throws in the new games.</li>
+<li><strong>Finish:</strong> on a double; on any number. At first on a double. In 301 and 501: the last dart must be a double, or may be any number. The high scores are kept apart.</li>
+<li><strong>Swing of the mark:</strong> slow; regular; fast. At first regular. How fast you must aim.</li>
+<li><strong>Shaking hand:</strong> off; small; large. At first off. Off: only your presses decide. Small and large add chance.</li>
+<li><strong>Help to finish:</strong> on or off. At first off. H and W then tell how to come to zero.</li>
+<li><strong>Computer speed:</strong> slow; regular; fast. At first regular. The pause before the computer throws.</li>
+<li><strong>Practice:</strong> Doubles; Triples; The bull.</li></ul>
+<h2 id="how-to-play-the-extended-games">How to play the extended games</h2>
+<p>Here you throw three darts a turn at a full board with 20 numbers. The thin outer ring counts double, the thin ring half way counts triple. The bull in the middle is 50, and the ring around it 25.</p>
+<p>Choose a target. Left and Right go around the board, Up goes out to the double and Down in to the triple and the bull. Or type it: S, D or T for single, double or triple, a number, or B for the bull.</p>
+<p>Enter begins to aim. A mark swings from left to right, and its tone gets higher near the middle. A bell rings right over the target: press Enter then. After that a mark goes from low to high. Press Enter at the bell again, and the dart flies.</p>
+<p>The bell always comes at the same time after you start, so you can learn the rhythm. If you miss, the game tells to which side. Delete cancels, and the dart stays in your hand. The option Shaking hand adds chance; without it, only you decide.</p>
+<p>301 and 501 count down to exactly zero, and the last dart must be a double or the bull. If you go below, or to one, you are bust: your turn ends and its points come back. An option allows any last dart.</p>
+<p>Cricket uses 20 to 15 and the bull. Three marks close a number; a double is two marks and a triple three. More hits are points until the others close it too. Close all and have the most points.</p>
+<p>Around the clock: hit 1, 2, 3 and so on to 20, and then the bull. Any ring counts.</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">Left and Right Arrow</th><td>The next number around the board</td></tr>
+<tr><th scope="row">Up and Down Arrow</th><td>Out to the double, in to the bull</td></tr>
+<tr><th scope="row">S, D, T</th><td>Single, double, triple</td></tr>
+<tr><th scope="row">0 to 9</th><td>Type a number</td></tr>
+<tr><th scope="row">B</th><td>The bull, then the ring around it</td></tr>
+<tr><th scope="row">Enter or Space</th><td>Aim, stop the mark, and throw</td></tr>
+<tr><th scope="row">Delete</th><td>Stop aiming, and keep the dart</td></tr>
+<tr><th scope="row">W</th><td>Whose turn it is, and the target</td></tr>
+<tr><th scope="row">P</th><td>All scores</td></tr>
+<tr><th scope="row">L</th><td>The last dart</td></tr>
+<tr><th scope="row">M</th><td>The marks in cricket</td></tr>
+<tr><th scope="row">H</th><td>How to finish, if the help is on</td></tr></tbody></table>
+<h2 id="practice">Practice</h2>
+<p>Practice is in Options, when Game type is extended.</p>
+<ul><li><strong>Doubles:</strong> ten darts at doubles that change</li>
+<li><strong>Triples:</strong> ten darts at triples</li>
+<li><strong>The bull:</strong> ten darts at the middle</li></ul>
+<h2 id="settings">Settings</h2>
+<p>The game remembers your choices and high scores in <code>%APPDATA%\LED Darts</code>.</p>
+<ul><li>Sounds for blind players: on or off. When off, a game has only the game sounds and no speech. Then it plays like the handheld.</li>
+<li>Game sounds: on or off. These are all the other sounds in a game. The handheld made none, so in the original game there are none.</li>
+<li>Announcements: full, short or off</li>
+<li>Speakers: stereo or mono</li>
+<li>Volumes: a master volume and one for each kind of sound. Each can be turned off.</li>
+<li>Display: brightness, high contrast, full screen. The window can be any size.</li>
+<li>Opening announcement: on, off, or play it now</li>
+<li>Try the sound device again: if it did not open at the start</li>
+<li>Restore the default settings: asks first</li></ul>
+<p>Settings change what you hear and see. They never make the game easier. Your screen reader sets the volume of the speech.</p>
+<h2 id="menus">Menus</h2>
+<p>Use Up and Down Arrow or Tab, then Enter or Right Arrow. Left Arrow or Escape goes back. The mouse also works. Leaving the window stops the game.</p>
+<h2 id="by-ear">Playing LED Darts by ear</h2>
+<p>You need no sight, no stereo and no fast speech to play. The sounds and the picture show the same game at the same moment. Neither tells more than the other, and playing by ear is not an easier game.</p>
+<h3 id="the-first-game-by-ear">The first game by ear</h3>
+<ol><li>The original: press Space. Quick tones tell that the light runs, and a longer one that it stops. The game says the points.</li>
+<li>A new game: choose a target, such as T 2 0 for the triple 20. Press Enter. A tone swings from left to right and gets higher near the middle. When the bell rings, press Enter. Then a tone climbs from low to high. Press Enter at the bell again, and the dart flies.</li>
+<li>The bell always comes at the same time, so count along: start, bell. With the regular swing that is 0.7 seconds.</li>
+<li>If you miss, the game says too far left, right, low or high.</li>
+<li>W tells whose turn it is and the target, P the scores, L the last dart, and M the marks in cricket.</li></ol>
+<p>F1 tells you what to do at any time.</p>
+<h3 id="the-sounds">The sounds</h3>
+<p>Learn the sounds, in Help, plays each of them. Sound quiz tests you.</p>
+<table><thead><tr><th scope="col">What it is</th><th scope="col">What you hear</th></tr></thead><tbody><tr><th scope="row">The light runs</th><td>Quick soft tones</td></tr>
+<tr><th scope="row">The light stops</th><td>Higher for more points; a loss falls</td></tr>
+<tr><th scope="row">A target is chosen</th><td>Higher for double, triple and bull</td></tr>
+<tr><th scope="row">The mark swings (new games)</th><td>Soft tones, higher near the middle</td></tr>
+<tr><th scope="row">The mark climbs (new games)</th><td>Tones from low to high</td></tr>
+<tr><th scope="row">Right over the target (new games)</th><td>A bell</td></tr>
+<tr><th scope="row">A dart lands (new games)</th><td>A thud; two bells for a double, three for a triple</td></tr>
+<tr><th scope="row">The bull (new games)</th><td>A thud and three rising bells</td></tr>
+<tr><th scope="row">Off the board (new games)</th><td>It falls on the floor</td></tr>
+<tr><th scope="row">Bust (new games)</th><td>Two low notes</td></tr></tbody></table>
+<h3 id="one-ear-or-one-speaker">One ear or one speaker</h3>
+<p>The mark that swings from left to right also changes its tone and rings a bell in the middle. So one ear or one speaker is enough.</p>
+<h3 id="braille-and-tactile-displays">Braille and tactile displays</h3>
+<p>Everything that is spoken goes through your screen reader, which can also show it in braille. The question keys give the whole state of the game in words, so a one-line display is enough. No key ever has to be held down. This has not been tried with a Monarch or any other device.</p>
+<h3 id="speech">Speech</h3>
+<p>The game speaks through JAWS, NVDA or another running screen reader, or else Windows speech. Settings, then Announcements, has full, short and off. Off keeps what you must act on. Backspace says the last message again, and R tells what happened before it.</p>
+<h3 id="if-something-is-wrong">If something is wrong</h3>
+<ul><li><strong>No sounds:</strong> open Settings and choose Try the sound device again. Then look at Sounds for blind players, Game sounds and the master volume.</li>
+<li><strong>No speech:</strong> make sure your screen reader is running, and that Sounds for blind players is on.</li>
+<li><strong>One sound hides another:</strong> turn that kind of sound down under Settings, then Volumes.</li>
+<li><strong>Lost in a game:</strong> press Escape. Everything stops, and stays stopped until you go on.</li></ul>
+<h3 id="what-has-not-been-tested">What has not been tested</h3>
+<p>The automatic tests check that sounds and words match the game. When this was written, no blind person had tested version 1.0.0. Nor had it been tried with each screen reader or a braille display, or by a person judging whether the sounds are pleasant and easy to tell apart. Please report what you find at <a href="https://github.com/krperry/led-darts/issues">the project's issues page</a>.</p>
+</main>
+</body>
+</html>
