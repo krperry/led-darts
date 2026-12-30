@@ -172,6 +172,61 @@ Practice is in Options, when Game type is extended.
 - **Triples:** ten darts at triples
 - **The bull:** ten darts at the middle
 
+## Game controller
+
+A game controller works as soon as you connect it. You never need one. The
+names are those of an Xbox controller. On a PlayStation controller, A is
+Cross, B is Circle, X is Square and Y is Triangle.
+
+### The original game
+
+| Control | What it does |
+| --- | --- |
+| A | PLAY: hold it and let go, or just press. |
+| X | Whose turn it is. |
+| Y | All points. |
+| Left bumper | The last light. |
+| Right bumper | What is on the card. |
+
+### The new games
+
+| Control | What it does |
+| --- | --- |
+| Directional pad or left stick, left and right | The next number around the board. |
+| Directional pad or left stick, up and down | Out to the double, in to the bull. |
+| A | Aim, stop the mark, and throw. |
+| B | Stop aiming, and keep the dart. |
+| X | The bull, then the ring around it. |
+| Y | How to finish, if the help is on. |
+| Left bumper | Whose turn it is, and the target. |
+| Right bumper | All scores. |
+| Left trigger | The last dart. |
+| Right trigger | The marks in cricket. |
+| Right stick, left and right | Choose a character. Press the stick to type it. Type a number. |
+| Right stick, up and down | Choose one of these, and press the stick to do it: Single; Double; Triple. |
+
+### In every game
+
+| Control | What it does |
+| --- | --- |
+| Start | Stop the game and open the game menu, or go on. |
+| Back | What to do now. Press it again for the full help page. |
+| Press the left stick | The last message again. |
+
+### In the menus
+
+| Control | What it does |
+| --- | --- |
+| Directional pad or left stick | Up and down choose a line. Hold it to go on. Left goes back. |
+| A | Choose the line. |
+| B | Go back. |
+| X | The last message again. |
+| Left and right bumper | The first and the last line. |
+| Back | Help. |
+
+The controller vibrates with what happens in the game, if it can. Controller
+vibration, in Settings, turns that on or off for all LED games.
+
 ## Settings
 
 The game remembers your choices and high scores in `%APPDATA%\LED Darts`.
@@ -236,6 +291,8 @@ on Linux and macOS, but that has not been tried.
 - `game.py`: aiming, all new games and the computer
 - `handheld.py`: keys, words and sounds of the original
 - `tables.py`: keys, words and sounds of the new games
+- `gamepad.py` and `gamepad_keys.py`: game controllers, the same in all LED
+  games
 - `main.py`: the menus, options and high scores
 - `tablesounds.py`: sounds that several games share
 - `players.py`: one running game, and the app around it
