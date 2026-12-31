@@ -1,6 +1,6 @@
 [project]
 name = "led-darts"
-version = "1.1.0"
+version = "1.2.0"
 description = "Darts like Tiger's little box of 1980, and 301, 501 and cricket on a full board, for blind and sighted players"
 license = "MIT"
 requires-python = ">=3.10"
